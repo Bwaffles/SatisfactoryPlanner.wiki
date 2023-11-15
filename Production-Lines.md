@@ -6,32 +6,64 @@ Wondering if there are 2 different directions to approach this.
 
 # Use Cases
 
-## Process resource from node
+## Process all resources from node
+
 Pioneer has extracted 300 iron ore from the 'Iron Ore - Blue Crater 1' node that they want to process into some items.
 
-1. Pioneers sets up a production line to process iron ore
-1. Pioneers selects recipe 'Standard Iron Ingot' (1 iron ore => 1 iron ingot)
-1. Pioneers selects the Iron Ore - Blue Crater 1 resource node as ingredient source for iron ore ingredient
+1. Pioneer sets up a production line to process iron ore
+1. Pioneer selects recipe 'Standard Iron Ingot' (1 iron ore => 1 iron ingot)
+1. Pioneer selects the 'Iron Ore - Blue Crater 1' resource node as ingredient source for iron ore ingredient
 1. Pioneer indicates they want to process 300 of the iron ore from the node
-1. Warehouse shows that there is 0 iron ore left to process from the 'Iron Ore - Blue Crater 1' node.
-1. Warehouse shows that there is 300 iron ingots available to process.
 
-Q: Let's say this node was using a Mk2 miner and I finally upgraded it so now I can get 780 iron from this node. Would I want to automatically upgrade the production to 780 ingots?
+**Warehouse**
+* Iron Ore - Blue Crater 1: 0
+* Iron Ingot: 300
 
-**Process 2 nodes of iron ore totaling 600 iron ore into 600 iron ingots**
+## Process some resources from node
 
-Set up a production line to build iron ingots using the standard recipe of 1 iron ore -> 1 iron ingot. Import items from multiple resource nodes and build as many iron ingots as possible from the number of iron ore available.
+Pioneer has extracted 300 iron ore from the 'Iron Ore - Blue Crater 1' node that they want to process into some items.
 
+1. Pioneer sets up a production line to process iron ore
+1. Pioneer selects recipe 'Standard Iron Ingot' (1 iron ore => 1 iron ingot)
+1. Pioneer selects the 'Iron Ore - Blue Crater 1' resource node as ingredient source for iron ore ingredient
+1. Pioneer indicates they want to process 150 of the iron ore from the node
 
-**Process 1 node of iron ore using 300 out of 600 ore into 300 iron ingots**
+**Warehouse**
+* Iron Ore - Blue Crater 1: 150
+* Iron Ingot: 150
 
-Set up a production line to build iron ingots using the standard recipe of 1 iron ore -> 1 iron ingot. Import items from a single resource node and customize how much to use.
+## Process resources from multiple nodes
 
-**Process 1 node of 600 iron ore into 600 iron ingots and those 600 iron ingots into 400 iron plates**
+Pioneer has extracted 300 iron ore from the 'Iron Ore - Blue Crater 1' and 300 iron ore from 'Iron Ore - Blue Crater 2' nodes that they want to process into some items.
 
-Set up a production line to build:
-1. Iron ingots using the standard recipe of 1 iron ore -> 1 iron ingot. Import 600 of single iron ore node.
-2. Iron plates using the standard recipe of 3 iron ingots -> 2 iron plates. Import 600 iron ingots from current production line.
+1. Pioneer sets up a production line to process iron ore
+1. Pioneer selects recipe 'Standard Iron Ingot' (1 iron ore => 1 iron ingot)
+1. Pioneer selects the 'Iron Ore - Blue Crater 1' resource node as ingredient source for iron ore ingredient
+1. Pioneer indicates they want to process 300 of the iron ore from the node
+1. Pioneer selects the 'Iron Ore - Blue Crater 2' resource node as ingredient source for iron ore ingredient
+1. Pioneer indicates they want to process 300 of the iron ore from the node
+
+**Warehouse**
+* Iron Ore - Blue Crater 1: 0
+* Iron Ore - Blue Crater 2: 0
+* Iron Ingot: 600
+
+## Process multiple items in single production line
+
+Pioneer has extracted 300 iron ore from the 'Iron Ore - Blue Crater 1' node that they want to process into some items.
+
+1. Pioneer sets up a production line to process iron ore
+1. Pioneer selects recipe 'Standard Iron Ingot' (1 iron ore => 1 iron ingot)
+1. Pioneer selects the 'Iron Ore - Blue Crater 1' resource node as ingredient source for iron ore ingredient
+1. Pioneer indicates they want to process 300 of the iron ore from the node to make 300 iron ingots
+1. Pioneer indicates they want to process the produced iron ingots
+1. Pioneer selects recipe 'Standard Iron Plate' (3 iron ingots => 2 iron plates)
+1. Pioneer indicates they want to process 300 of the iron ingots to make 200 iron plates
+
+**Warehouse**
+* Iron Ore - Blue Crater 1: 0
+* Iron Ingot: 0
+* Iron Plate: 200
 
 **Process 1 iron ore node into 300 iron ingots and 300 steel ingots**
 
