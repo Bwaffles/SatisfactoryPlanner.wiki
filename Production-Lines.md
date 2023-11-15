@@ -6,7 +6,7 @@ Wondering if there are 2 different directions to approach this.
 
 # Use Cases
 
-## Process resource node
+## Process resource from node
 Pioneer has extracted 300 iron ore from the 'Iron Ore - Blue Crater 1' node that they want to process into some items.
 
 1. Pioneers sets up a production line to process iron ore
