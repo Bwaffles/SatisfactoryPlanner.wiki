@@ -6,9 +6,15 @@ Wondering if there are 2 different directions to approach this.
 
 # Use Cases
 
-**Process 1 node of 600 iron ore into 600 iron ingots**
+## Process resource node
+Pioneer has extracted 300 iron ore from the 'Iron Ore - Blue Crater 1' node that they want to process into some items.
 
-Set up a production line to build iron ingots using the standard recipe of 1 iron ore -> 1 iron ingot. Import items from a single resource node and build as many iron ingots as possible from the number of iron ore available.
+1. Pioneers sets up a production line to process iron ore
+1. Pioneers selects recipe 'Standard Iron Ingot' (1 iron ore => 1 iron ingot)
+1. Pioneers selects the Iron Ore - Blue Crater 1 resource node as ingredient source for iron ore ingredient
+1. Pioneer indicates they want to process 300 of the iron ore from the node
+1. Warehouse shows that there is 0 iron ore left to process from the 'Iron Ore - Blue Crater 1' node.
+1. Warehouse shows that there is 300 iron ingots available to process.
 
 Q: Let's say this node was using a Mk2 miner and I finally upgraded it so now I can get 780 iron from this node. Would I want to automatically upgrade the production to 780 ingots?
 
