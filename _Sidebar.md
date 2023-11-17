@@ -2,4 +2,4 @@
 
 **Getting Started**
 
-[Development Setup](https://github.com/Bwaffles/SatisfactoryPlanner/wiki/Development-Setup)
+* [Development Setup](https://github.com/Bwaffles/SatisfactoryPlanner/wiki/Development-Setup)
