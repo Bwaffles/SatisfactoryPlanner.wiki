@@ -15,6 +15,18 @@ There are 3 main components:
    - A new instance of the database is created every time with all the migrations. Your custom data will be wiped out every time, however since the users accounts are managed externally you can just use your same login credentials which will trigger the create user process.
    - You can connect to this db instance through pgAdmin to run selects
 
+# Prerequisites
+
+## node && npm
+
+Currently using node v21.6.1. I'm installing it using nvm to more easily be able to switch versions and perform updates. It can be downloaded from https://github.com/coreybutler/nvm-windows/releases. Once downloaded, you just need to run `nvm install latest` and `nvm use latest`. This will set you up to be able to npm. No matter how you go about getting npm on your machine you need it for the dev build process to succeed.
+
+In the future, I'd like to have the build script run the nvm commands to ensure everyone is using the same version, but will leave that as a future me problem.
+
+## Docker
+
+Docker needs to be installed and running.
+
 # Troubleshooting
 
 If you get an error trying to start the API like this
