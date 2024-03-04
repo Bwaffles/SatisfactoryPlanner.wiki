@@ -15,6 +15,12 @@ There are 3 main components:
    - A new instance of the database is created every time with all the migrations. Your custom data will be wiped out every time, however since the users accounts are managed externally you can just use your same login credentials which will trigger the create user process.
    - You can connect to this db instance through pgAdmin to run selects
 
+# Install Docker Desktop
+
+You can install Docker Desktop following:
+
+Install [Docker Desktop For Windows](https://docs.docker.com/docker-for-windows/install/)
+
 # Prerequisites
 
 ## node && npm
