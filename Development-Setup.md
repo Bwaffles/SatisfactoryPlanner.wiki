@@ -42,8 +42,8 @@ Create a `.env` file under `src\UI\SatisfactoryPlanner.UI`.
 ```
 REACT_APP_API_URL=http://localhost:55915/api
 REACT_APP_API_REDIRECT_URL=http://localhost:3000/loginRedirect
-REACT_APP_AUTH0_DOMAIN=satisfactoryplanner-dev.us.auth0.com
-REACT_APP_AUTH0_CLIENT_ID=ocy0JnGyBshdUlIozNyMiKdyoUagFZmy
+REACT_APP_AUTH0_DOMAIN=The Domain of `Web App (React)` in Auth0
+REACT_APP_AUTH0_CLIENT_ID=The Client ID of `Web App (React)` in Auth0
 ```
 
 ## Starting the Application
