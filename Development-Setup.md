@@ -1,6 +1,36 @@
-# Overview
+# Prerequisites
 
-In Visual Studio, set the start up project to the `_build` project. Now when you hit F5 it will run the build console application which runs the default Nuke build. The default build is set to `StartDevelopmentEnvironment` which will compile and run all the necessary components to work on the project.
+## Install Docker Desktop
+
+You can install Docker Desktop following:
+
+Install [Docker Desktop For Windows](https://docs.docker.com/docker-for-windows/install/)
+
+## node && npm
+
+Currently using node v21.6.1. I'm installing it using nvm to more easily be able to switch versions and perform updates. It can be downloaded from https://github.com/coreybutler/nvm-windows/releases. Once downloaded, you just need to run `nvm install latest` and `nvm use latest`. This will set you up to be able to npm. No matter how you go about getting npm on your machine you need it for the dev build process to succeed.
+
+In the future, I'd like to have the build script run the nvm commands to ensure everyone is using the same version, but will leave that as a future me problem.
+
+## Nuke
+???
+
+## Starting the Application
+From the command line run 'Nuke StartApplication' and it will start all the services. The web app will start automatically in the browser when ready.
+
+1. API 
+   - Runs on `localhost:55915`
+1. Web App
+   - Runs on `localhost:3000` and will open in the browser
+1. Database
+   - Runs container 'db' on port `1401`
+     - `db-migrator` is run once to apply migrations
+   - A new instance of the database is created every time with all the migrations. Your custom data will be wiped out every time, however since the users accounts are managed externally you can just use your same login credentials which will trigger the create user process.
+   - You can connect to this db instance through pgAdmin to run selects
+
+## Running Development Environment
+
+In `Visual Studio`, set the start up project to the `_build` project. Now when you hit F5 it will run the build console application which runs the default Nuke build. The default build is set to `StartDevelopmentEnvironment` which will compile and run all the necessary components to work on the project.
 
 There are 3 main components:
 
@@ -11,27 +41,11 @@ There are 3 main components:
    - Runs on `localhost:3000` and will open in the browser
    - Has hot reload on so you can edit files without needing to rebuild
 1. Database
-   - Runs in docker container 'satisfactory-planner-development-db' on port `1401`
+   - Runs docker project 'satisfactory-planner':
+     - Runs container 'db' on port `1401`
+     - `db-migrator` is run once to apply migrations
    - A new instance of the database is created every time with all the migrations. Your custom data will be wiped out every time, however since the users accounts are managed externally you can just use your same login credentials which will trigger the create user process.
    - You can connect to this db instance through pgAdmin to run selects
-
-# Install Docker Desktop
-
-You can install Docker Desktop following:
-
-Install [Docker Desktop For Windows](https://docs.docker.com/docker-for-windows/install/)
-
-# Prerequisites
-
-## node && npm
-
-Currently using node v21.6.1. I'm installing it using nvm to more easily be able to switch versions and perform updates. It can be downloaded from https://github.com/coreybutler/nvm-windows/releases. Once downloaded, you just need to run `nvm install latest` and `nvm use latest`. This will set you up to be able to npm. No matter how you go about getting npm on your machine you need it for the dev build process to succeed.
-
-In the future, I'd like to have the build script run the nvm commands to ensure everyone is using the same version, but will leave that as a future me problem.
-
-## Docker
-
-Docker needs to be installed and running.
 
 # Troubleshooting
 
