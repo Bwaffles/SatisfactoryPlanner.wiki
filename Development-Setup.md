@@ -15,6 +15,37 @@ In the future, I'd like to have the build script run the nvm commands to ensure 
 ## Nuke
 ???
 
+## Configuration
+
+### Docker Compose
+Create a `.env` file in the `src` directory with the following values. These will be used in docker compose.
+
+```
+DB_USER=user_name
+DB_PASSWORD=user_password
+```
+
+### API
+Add user secrets to `SatisfactoryPlanner.API` project. These will be used when `Running the Development Environment` in Visual Studio.
+
+```
+{
+  "ConnectionStrings": {
+    "SatisfactoryPlanner": "Server=127.0.0.1:1401;User Id=user_name;Password=user_password;Database=satisfactory-planner;"
+  }
+}
+```
+
+### UI
+Create a `.env` file under `src\UI\SatisfactoryPlanner.UI`.
+
+```
+REACT_APP_API_URL=http://localhost:55915/api
+REACT_APP_API_REDIRECT_URL=http://localhost:3000/loginRedirect
+REACT_APP_AUTH0_DOMAIN=satisfactoryplanner-dev.us.auth0.com
+REACT_APP_AUTH0_CLIENT_ID=ocy0JnGyBshdUlIozNyMiKdyoUagFZmy
+```
+
 ## Starting the Application
 From the command line run 'Nuke StartApplication' and it will start all the services. The web app will start automatically in the browser when ready.
 
