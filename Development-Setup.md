@@ -5,17 +5,22 @@
 * .NET 8 SDK
 * .NET 6 SDK - the build project uses Nuke which depends on .NET 6
 
-## Install Docker Desktop
-
-You can install Docker Desktop following:
-
-Install [Docker Desktop For Windows](https://docs.docker.com/docker-for-windows/install/)
-
 ## node && npm
 
 Currently using node v21.7.1. I'm installing it using nvm to more easily be able to switch versions and perform updates. It can be downloaded from https://github.com/coreybutler/nvm-windows/releases. Once downloaded, you just need to run `nvm install latest` and `nvm use latest`. This will set you up to be able to npm. No matter how you go about getting npm on your machine you need it for the dev build process to succeed.
 
 In the future, I'd like to have the build script run the nvm commands to ensure everyone is using the same version, but will leave that as a future me problem.
+
+## Nuke
+You can build the project without the Nuke tool installed, but to run targets other than the default and to work with it from the command line you will need the tool installed. It seems to only work when installed globally `dotnet tool install nuke.globaltool --global`.
+
+https://nuke.build/docs/getting-started/installation/
+
+## Install Docker Desktop
+
+You can install Docker Desktop following:
+
+Install [Docker Desktop For Windows](https://docs.docker.com/docker-for-windows/install/)
 
 ## Configuration
 
