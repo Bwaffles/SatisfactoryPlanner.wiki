@@ -53,7 +53,24 @@ REACT_APP_AUTH0_DOMAIN=The Domain of `Web App (React)` in Auth0
 REACT_APP_AUTH0_CLIENT_ID=The Client ID of `Web App (React)` in Auth0
 ```
 
-## Starting the Application
+### Db Migrations (Optional)
+When you want to run the DatabaseMigrator.Functions project you will need to add a file `local.settings.json` in the project folder. It should look something like this:
+
+```
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "ConnectionString_Server": "Server=127.0.0.1:1401;User Id=user_name;Password=user_password",
+    "ConnectionString_Database": "Server=127.0.0.1:1401;User Id=user_name;Password=PgD8GMoaBuser_password;Database=satisfactory-planner;"
+  }
+}
+```
+
+This is only required when running migrations through the azure functions app. Normally migrations are performed using the console app and are automatically performed during the app startup. This function app handles the migrations during deployment.
+
+# Starting the Application
 From the command line run 'Nuke StartApplication' and it will start all the services. The web app will start automatically in the browser when ready.
 
 1. API 
@@ -66,7 +83,7 @@ From the command line run 'Nuke StartApplication' and it will start all the serv
    - A new instance of the database is created every time with all the migrations. Your custom data will be wiped out every time, however since the users accounts are managed externally you can just use your same login credentials which will trigger the create user process.
    - You can connect to this db instance through pgAdmin to run selects
 
-## Running Development Environment
+# Running Development Environment
 
 In `Visual Studio`, set the start up project to the `_build` project. Now when you hit F5 it will run the build console application which runs the default Nuke build. The default build is set to `StartDevelopmentEnvironment` which will compile and run all the necessary components to work on the project.
 
