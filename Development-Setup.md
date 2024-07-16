@@ -53,23 +53,6 @@ REACT_APP_AUTH0_DOMAIN=The Domain of `Web App (React)` in Auth0
 REACT_APP_AUTH0_CLIENT_ID=The Client ID of `Web App (React)` in Auth0
 ```
 
-### Db Migrations (Optional)
-When you want to run the DatabaseMigrator.Functions project you will need to add a file `local.settings.json` in the project folder. It should look something like this:
-
-```
-{
-  "IsEncrypted": false,
-  "Values": {
-    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
-    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
-    "ConnectionString_Server": "Server=127.0.0.1:1401;User Id=user_name;Password=user_password",
-    "ConnectionString_Database": "Server=127.0.0.1:1401;User Id=user_name;Password=PgD8GMoaBuser_password;Database=satisfactory-planner;"
-  }
-}
-```
-
-This is only required when running migrations through the azure functions app. Normally migrations are performed using the console app and are automatically performed during the app startup. This function app handles the migrations during deployment.
-
 # Starting the Application
 From the command line run 'Nuke StartApplication' and it will start all the services. The web app will start automatically in the browser when ready.
 
